@@ -1,0 +1,36 @@
+:root {
+  /* 1. Sobrescribir colores del tema global de Bootstrap */
+  --bs-primary: #C36449;       /* Terracota */
+  --bs-secondary: #4A583B;     /* Verde Oliva Oscuro */
+  --bs-light: #F5F2EA;         /* Beige Claro */
+  --bs-dark: #3B3129;          /* Marrón Oscuro */
+  
+  /* 2. Colores del cuerpo de la página */
+  --bs-body-bg: #F5F2EA;       /* Fondo principal de la web */
+  --bs-body-color: #3B3129;    /* Color del texto principal */
+  
+  /* 3. Bordes y elementos adicionales */
+  --bs-border-color: #D6D1CA;  /* Bordes sutiles */
+  --custom-cream: #FCFBF7;     /* Fondo de las tarjetas (Personalizado) */
+  
+  /* 4. Enlaces (Links) */
+  --bs-link-color: #4A583B;    /* Color de los links (Verde Oliva) */
+  --bs-link-hover-color: #C36449; /* Color al pasar el mouse por encima (Terracota) */
+}
+
+/* 5. Personalización de los botones primarios (btn-primary) */
+.btn-primary {
+  --bs-btn-bg: #C36449;
+  --bs-btn-border-color: #C36449;
+  --bs-btn-color: #FCFBF7; /* Texto crema sobre fondo terracota */
+  
+  /* Efecto Hover para que se oscurezca un poco al pasar el mouse */
+  --bs-btn-hover-bg: #af543a;
+  --bs-btn-hover-border-color: #af543a;
+  --bs-btn-hover-color: #FCFBF7;
+}
+
+/* 6. Utilidad extra opcional para tus tarjetas en color crema */
+.bg-cream {
+  background-color: var(--custom-cream) !important;
+}
