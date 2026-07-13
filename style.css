@@ -7,11 +7,11 @@
   
   /* 2. Colores del cuerpo de la página */
   --bs-body-bg: #F5F2EA;       /* Fondo principal de la web */
-  --bs-body-color: #3B3129;    /* Color del texto principal */
+  --bs-body-color: #c5610f;    /* Color del texto principal */
   
   /* 3. Bordes y elementos adicionales */
   --bs-border-color: #D6D1CA;  /* Bordes sutiles */
-  --custom-cream: #FCFBF7;     /* Fondo de las tarjetas (Personalizado) */
+  --custom-cream: #f0e8c9;     /* Fondo de las tarjetas (Personalizado) */
   
   /* 4. Enlaces (Links) */
   --bs-link-color: #4A583B;    /* Color de los links (Verde Oliva) */
@@ -34,3 +34,14 @@
 .bg-cream {
   background-color: var(--custom-cream) !important;
 }
+
+.navlinkActivo{
+  color: #e43808 !important;;
+}
+
+a:hover{
+  color: #C36449 !important;
+  transition: all 0.2s ease-in-out;
+  text-decoration: underline;
+}
+
